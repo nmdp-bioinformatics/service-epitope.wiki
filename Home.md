@@ -1,6 +1,6 @@
 Welcome to the service-epitope wiki!
 
-# # # ## Build and Run the service
+# Build and Run the service
 
 Clone the repository
 ```
