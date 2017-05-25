@@ -1,13 +1,13 @@
 Welcome to the service-epitope wiki!
 
-#Build and Run the service
+# # # ## Build and Run the service
 
 Clone the repository
 ```
 https://github.com/nmdp-bioinformatics/service-epitope
 ```
 
-Build the project
+# Build the project
 ```
 cd service-epitope
 mvn clean install
