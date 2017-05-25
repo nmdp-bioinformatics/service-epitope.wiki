@@ -7,13 +7,13 @@ Clone the repository
 https://github.com/nmdp-bioinformatics/service-epitope
 ```
 
-# Build the project
+## Build the project
 ```
 cd service-epitope
 mvn clean install
 ```
 
-Run the service
+## Run the service
 ```
 java -jar dropwizard/target/epitope-dropwizard-0.0.2-SNAPSHOT.jar server dropwizard/src/main/resources/internal.yml
 ```
