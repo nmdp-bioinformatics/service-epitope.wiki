@@ -2,7 +2,7 @@
 
 Clone the repository
 ```
-https://github.com/nmdp-bioinformatics/service-epitope
+https://github.com/nmdp-bioinformatics/service-epitope.git
 ```
 
 ## Build the project
