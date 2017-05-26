@@ -16,4 +16,4 @@ mvn clean install
 java -jar dropwizard/target/epitope-dropwizard-0.0.2-SNAPSHOT.jar server dropwizard/src/main/resources/internal.yml
 ```
 
-The service is accessible at [http://localhost:48080/](http://localhost:48080/)
+The service will then be accessible at [http://localhost:48080/](http://localhost:48080/)
