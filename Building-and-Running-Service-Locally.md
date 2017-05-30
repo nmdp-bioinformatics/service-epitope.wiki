@@ -4,7 +4,7 @@ Clone the repository
 Pre-requisites:
 * Java JDK7 or 8
 * Git
-* Maven
+* Apache Maven
 
 ```
 https://github.com/nmdp-bioinformatics/service-epitope.git
