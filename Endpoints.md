@@ -42,7 +42,7 @@ HTTP Method: **POST**\
 /alleles\
 ***
 # Groups
-Returns immunogenicity groups with their associated alleles.\
+Returns immunogenicity groups with their associated alleles.
 ***
 HTTP Method: **GET**\
 /groups\
