@@ -114,3 +114,8 @@ HTTP Method: **POST**\
 /groups\
 ***
 # Matches
+
+***
+
+**PATCH** and **DELETE** not supported.
+
