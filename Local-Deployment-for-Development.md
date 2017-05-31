@@ -1,4 +1,4 @@
-# Build and Run the service
+# Grab the code from the nmdp-bioinformatics Github page
 
 Pre-requisites:
 * Java JDK7 or 8
@@ -7,7 +7,7 @@ Pre-requisites:
 
 Clone the repository
 ```
-https://github.com/nmdp-bioinformatics/service-epitope.git
+git clone https://github.com/nmdp-bioinformatics/service-epitope.git
 ```
 
 ## Build the project
