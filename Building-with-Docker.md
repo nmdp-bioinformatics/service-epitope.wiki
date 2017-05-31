@@ -3,8 +3,10 @@
 This page walks you through how to build the epitope-service image and how to run the service in its own container.
 
 Prerequisites:
+* An Integrated Development Environment (IDE of your choice) eg. Netbeans, Eclipse, IntelliJ, Atom.
 * Java JDK7 or 8
-* Apache Maven
+  * A software development environment for building applications, applets, and components using the java programming language. Required for viewing/modifying the source code in your preferred IDE.
+* Apache Maven  
 * Docker
 * Docker Quickstart Terminal
 
