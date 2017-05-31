@@ -10,7 +10,8 @@
 * Git 
   * A Version Control System that allows for developers to collaboratively work on the same code at the same time from their own machines. https://git-scm.com/downloads
 
-**Clone the repository**
+**Clone the repository:**   
+This command copies all of the files from the service-epitope repository on to your machine and stores them in their own directory.
 ```
 git clone https://github.com/nmdp-bioinformatics/service-epitope.git
 ```
