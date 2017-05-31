@@ -1,8 +1,8 @@
 # Alleles
-Returns alleles with their associated immunogenicity groups.\
+Returns alleles with their associated immunogenicity groups.
 ***
 HTTP Method: **GET**\
-/alleles\
+**/alleles**\
 **Request:** Request query parameters
 * allele: allele name or URI
 * group: group number (0-3)
@@ -21,7 +21,7 @@ _Example_
   },...
 ]
 ```
-/alleles/{allele}\
+**/alleles/{allele}**\
 **Request:** Request query parameters
 * allele: allele name or URI
 * race: race code
@@ -39,8 +39,8 @@ _Example_
 ```
 ***
 HTTP Method: **POST**\
-/alleles\
-Request body application/json, specify allele for which to associate immunogenicity group.
+**/alleles**\
+**Request:** body application/json, specify allele for which to associate immunogenicity group.
 
 * Allele/s
 * Group
@@ -87,7 +87,7 @@ _Example_
 Returns immunogenicity groups with their associated alleles.
 ***
 HTTP Method: **GET**\
-/groups\
+**/groups**\
 **Request:** Request query parameters
 * alleles
 * groups
@@ -106,22 +106,7 @@ _Example_
       "HLA-DPB1*120:01N",
       "HLA-DPB1*154:01N",
       "HLA-DPB1*159:01N",
-      "HLA-DPB1*161:01N",
-      "HLA-DPB1*216:01N",
-      "HLA-DPB1*218:01N",
-      "HLA-DPB1*328:01N",
-      "HLA-DPB1*357:01N",
-      "HLA-DPB1*382:01N",
-      "HLA-DPB1*401:01N",
-      "HLA-DPB1*403:01N",
-      "HLA-DPB1*450:01N",
-      "HLA-DPB1*455:01N",
-      "HLA-DPB1*507:01N",
-      "HLA-DPB1*551:01N",
-      "HLA-DPB1*570:01N",
-      "HLA-DPB1*598:01N",
-      "HLA-DPB1*61:01N",
-      "HLA-DPB1*64:01N"
+       ...
     ]
   },
   {
@@ -134,7 +119,7 @@ _Example_
   }
 ]
 ```
-/groups/{group}\
+**/groups/{group}**\
 **Request:** Request query parameters
 * group (0-3)
 
@@ -153,9 +138,8 @@ _Example_
 ```
 ***
 HTTP Method: **POST**\
-/groups
-
-Request body application/json, specify allele for which to associate immunogenicity group.
+**/groups**\
+**Request:** body application/json, specify allele for which to associate immunogenicity group.
 
 * Allele/s
 * Group/s
@@ -186,22 +170,7 @@ _Example_
       "HLA-DPB1*120:01N",
       "HLA-DPB1*154:01N",
       "HLA-DPB1*159:01N",
-      "HLA-DPB1*161:01N",
-      "HLA-DPB1*216:01N",
-      "HLA-DPB1*218:01N",
-      "HLA-DPB1*328:01N",
-      "HLA-DPB1*357:01N",
-      "HLA-DPB1*382:01N",
-      "HLA-DPB1*401:01N",
-      "HLA-DPB1*403:01N",
-      "HLA-DPB1*450:01N",
-      "HLA-DPB1*455:01N",
-      "HLA-DPB1*507:01N",
-      "HLA-DPB1*551:01N",
-      "HLA-DPB1*570:01N",
-      "HLA-DPB1*598:01N",
-      "HLA-DPB1*61:01N",
-      "HLA-DPB1*64:01N"
+      ...
     ]
   },
   {
@@ -222,9 +191,8 @@ Returns list of match results correlated by token (or genotypes, if no token is 
 The reported match grade is the most optimistic outcome possible with a probability greater than 0.01.
 ***
 HTTP Method: **POST**\
-/matches
-
-Request body application/json, specify match request for which to create match results.
+**/matches**\
+**Request:** body application/json, specify match request for which to create match results.
 
 * Recipient HLA-DPB1
 * Recipient Race
