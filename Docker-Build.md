@@ -1,14 +1,17 @@
-# Docker
+# Building this Service with Docker  
+This page walks you through how to build the epitope-service image and how to run the service in its own container with Docker.
+ 
+What is Docker?
+* https://www.docker.com/what-docker
 
-This page walks you through how to build the epitope-service image and how to run the service in its own container.
-
-Prerequisites:
-* An Integrated Development Environment (IDE of your choice) eg. Netbeans, Eclipse, IntelliJ, Atom.
+**Prerequisites:**  
+* An Integrated Development Environment (IDE) of your choice eg. Netbeans, Eclipse, IntelliJ, Atom, etc.
 * Java JDK7 or 8
   * A software development environment for building applications, applets, and components using the java programming language. Required for viewing/modifying the source code in your preferred IDE.
-* Apache Maven  
+* Apache Maven
+  * A java software building and managing tool. https://maven.apache.org/what-is-maven.html
 * Docker
-* Docker Quickstart Terminal
+* Docker Quickstart Terminal (optional)
 
 ## Building Docker Image
 Use your CLI to maneuver to the directory which contains the service's pom.xml file ```service-epitope/dropwizard```. Once there, run the command ```mvn clean package```. This will create a new directory ```target```. Navigate to the docker directory nested inside target ```cd target/docker/```. 
