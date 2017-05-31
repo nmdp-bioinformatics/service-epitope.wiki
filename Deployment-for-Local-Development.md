@@ -1,9 +1,6 @@
-# Grab the code from the nmdp-bioinformatics Github page
+# Grab the Code
 
-Pre-requisites:
-* Java JDK7 or 8
-* Git
-* Apache Maven
+
 
 Clone the repository
 ```
