@@ -14,7 +14,7 @@ mvn exec:java
 ```
 3. FitNesse should then be accessible here http://localhost:48082
 
-Thats it! You can freely edit the FitNesse page to test any modifications you made in development. 
+Thats it! You can freely edit the FitNesse page to ensure your DPB1 epitope service is running as it should. 
 
 
 
