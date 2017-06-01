@@ -2,6 +2,7 @@
 
 FitNesse is a wiki web server that is used as a tool for specifying and verifying application acceptance criteria. To learn more about this tool click [HERE](http://fitnesse.org/FitNesse.UserGuide).
 
+## Run FitNesse
 FitNesse comes preloaded in our epitope service package. You can see it as a directory inside your service-epitope directory. In order to use Fitnesse to write your own tests follow these simple steps.
 1. Navigate to the fitness directory
 ```
