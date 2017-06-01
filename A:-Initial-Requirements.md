@@ -9,4 +9,3 @@
 * [Git](https://git-scm.com/downloads) 
   * Allows developers to collaboratively work on the same code at the same time from their own machines. 
 * [Docker](https://www.docker.com/get-docker)
-* [Docker Toolbox](https://www.docker.com/products/docker-toolbox) (optional)
