@@ -26,5 +26,3 @@ It may take a little while for the epitope-service to boot up. You can check to 
 Once up and running you can access the epitope-service through your localhost on port 48080.
 
 http://localhost:48080
-
-**Note:** if you are doing this through the Docker Quickstart terminal you will need to get the ip address of the machine the docker services are deployed in. To do this, issue the command ```docker-machine ip default``` and copy and paste that in replace of localhost.
