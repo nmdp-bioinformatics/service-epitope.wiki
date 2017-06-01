@@ -1,0 +1,19 @@
+## What is FitNesse?
+
+FitNesse is a wiki web server that is used as a tool for specifying and verifying application acceptance criteria. To learn more about this tool click [HERE](http://fitnesse.org/FitNesse.UserGuide).
+
+FitNesse comes preloaded in our epitope service package. You can see it as a directory inside your service-epitope directory. In order to use Fitnesse to write your own tests follow these simple steps.
+1. Navigate to the fitness directory
+```
+cd fitnesse
+```
+2. Issue the following maven command from inside the fitnesse directory
+```
+mvn exec:java
+```
+3. FitNesse should then be accessible here http://localhost:48082
+
+Thats it! You can freely edit the FitNesse page to test any modifications you made in development. 
+
+
+
