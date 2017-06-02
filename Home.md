@@ -1,9 +1,9 @@
 ### Welcome to the service-epitope wiki!
 
-This service reports on HLA-DPB1 alleles and their associated immunogenicity groups and provides matching functions.
+This service reports on HLA-DPB1 alleles and their associated immunogenicity groups and provides matching functions by leveraging the algorithm proposed in this [paper](http://www.bbmt.org/article/S1083-8791(14)00656-9/fulltext).
 ***
 ### DPB1 TCE Matching Overview
-DPB1 alleles are classified by immunogeneticity into 3 groups.  Numbers indicate the group of the HLA-DPB1 alleles of the donor or of the recipient.  Classification of HLA-DPB1 mismatches as permissive or non permissive in GvH or in HvG direction is indicated for all possible combinations
+DPB1 alleles are classified by immunogeneticity into 3 groups.  Numbers indicate the group of the HLA-DPB1 alleles of the donor or of the recipient.  Classification of HLA-DPB1 mismatches as permissive or non permissive in GvH or in HvG direction is indicated for all possible combinations. 
 ### DPB1 T-Cell Epitope Matching Status   
 * **MATCH:** Includes donors with DPB1 alleles that are either allele matched or antigen recognition site matched to the patient’s alleles.
 * **PERMISSIVE:** Includes donors with DPB1 alleles considered to be permissive (do not result in a poor clinical outcome) to the patient’s alleles.
@@ -16,7 +16,7 @@ DPB1 alleles are classified by immunogeneticity into 3 groups.  Numbers indicate
 **Related Links:**
 * https://bioinformatics.bethematchclinical.org/
 * https://ghr.nlm.nih.gov/gene/HLA-DPB1
-* http://www.bbmt.org/article/S1083-8791(14)00656-9/fulltext
+
 
 
 
