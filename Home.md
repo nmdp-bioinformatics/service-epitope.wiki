@@ -1,6 +1,6 @@
 ### Welcome to the service-epitope wiki!
 
-This service reports on HLA-DPB1 alleles and their associated immunogenicity groups and provides matching functions. The immunogenicity groups are assigned based on the functional distance scores of the alleles. To learn more about this checkout this [paper](http://www.bbmt.org/article/S1083-8791(14)00656-9/fulltext).
+This service reports on HLA-DPB1 alleles and their associated immunogenicity groups and provides matching functions. The immunogenicity groups are assigned by crossreactivity patterns of T-cells alloreactive to DPB1*09:01. To learn more about this checkout this [paper](http://www.bbmt.org/article/S1083-8791(14)00656-9/fulltext).
 ***
 ### DPB1 TCE Matching Overview
 DPB1 alleles are classified by immunogeneticity into 3 groups.  Numbers indicate the group of the HLA-DPB1 alleles of the donor or of the recipient.  Classification of HLA-DPB1 mismatches as permissive or non permissive in GvH or in HvG direction is indicated for all possible combinations. 
