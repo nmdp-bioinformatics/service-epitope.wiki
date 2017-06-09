@@ -1,4 +1,5 @@
-## What is FitNesse?
+![](https://user-images.githubusercontent.com/28784768/26990188-6722c7f8-4d1b-11e7-9393-5660ff33ae1b.png)
+## What is FitNesse? 
 
 FitNesse is a wiki web server that is used as a tool for specifying and verifying application acceptance criteria. To learn more about this tool click [HERE](http://fitnesse.org/FitNesse.UserGuide).
 
