@@ -14,6 +14,8 @@ mvn exec:java
 ```
 3. FitNesse should then be accessible here http://localhost:48082
 
+![](https://user-images.githubusercontent.com/28784768/26990067-01574f7a-4d1b-11e7-9790-0794cc989d77.png)
+
 **Note:** In order for FitNesse to work you must ensure that the epitope service is running on your local machine. Refer to the *B: Deployment for Local Development* page in the sidebar on the right to find out how to get the service running.
 
 Thats it! You can freely edit the FitNesse page to ensure your DPB1 epitope service is running as it should. 
