@@ -231,5 +231,5 @@ _Example_
 ```
 ***
 
-**PATCH** and **DELETE** not supported.
+**PUT**, **PATCH** and **DELETE** not supported.
 
